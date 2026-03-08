@@ -1,0 +1,7 @@
+{
+  "name": "KSA AUTOMATION",
+  "description": "Premium Image and Video Generation platform for mockups, POD assets, and cinematic animations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
